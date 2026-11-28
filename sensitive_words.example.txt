@@ -1,0 +1,12 @@
+# Public Example Sensitive Dictionary (Safe for Git)
+# Copy to .private_sensitive_words.txt and add your own private terms.
+# Format: TYPE:TERM (Supported types: LOC, SITE, CELL, PERSON, ORG)
+
+LOC:示例市
+LOC:示例县
+LOC:示例村
+SITE:示例高铁北站
+SITE:CBN-示例市示例县示范站-H5H
+PERSON:张某某
+PERSON:李某某
+ORG:示例通信技术有限公司

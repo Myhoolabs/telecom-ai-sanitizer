@@ -1,0 +1,39 @@
+# Private local sensitive dictionary & vaults (NEVER COMMIT)
+.private_sensitive_words.txt
+*.vault.db
+*.vault.db-*
+vault.db
+vault.db-*
+*.sqlite
+*.sqlite3
+config.local.json
+.env*
+
+# Runtime artifacts & live test sandboxes
+.runs/
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+
+# Live network sample files & real business materials (NEVER COMMIT)
+samples/
+*.xlsx
+*.xls
+*.docx
+*.eml
+*.csv
+*.html
+!docs/*.html
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Whitelist sanitized deliverables under results/
+results/*
+!results/*/
+results/*/*
+!results/*/*.md
+!results/*/*_脱敏版.xlsx
+!results/*/*_脱敏版.docx
